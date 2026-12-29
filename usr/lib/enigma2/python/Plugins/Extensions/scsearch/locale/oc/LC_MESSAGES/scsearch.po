@@ -89,7 +89,7 @@ msgid "Code:"
 msgstr "Còde:"
 
 msgid "Code: {self.captcha_code}"
-msgstr "Còde: {còde_auto.captcha}"
+msgstr "Còde: {self.captcha_code}"
 
 msgid "Commedia"
 msgstr "Comèdia"

@@ -8,7 +8,7 @@ import os
 import traceback
 
 __license__ = "GPL-2.0"
-__version__ = "1.30"
+__version__ = "1.31"
 
 # Domain and path for translation files
 PluginLanguageDomain = "scsearch"

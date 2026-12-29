@@ -14,10 +14,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d titles"
-msgstr "% d ماۋزۇ"
+msgstr "%d ماۋزۇ"
 
 msgid "%s %s"
-msgstr "% s% s"
+msgstr "%s%s"
 
 msgid "--- MOVIES ---"
 msgstr "--- MOVIES ---"
@@ -62,7 +62,7 @@ msgid "CANCEL"
 msgstr "CANCEL"
 
 msgid "CB01 playback error: %s"
-msgstr "CB01 قويۇش خاتالىقى:% s"
+msgstr "CB01 قويۇش خاتالىقى:%s"
 
 msgid "CONFIRM"
 msgstr "CONFIRM"
@@ -116,7 +116,7 @@ msgid "Description not available."
 msgstr "چۈشەندۈرۈش يوق."
 
 msgid "Details for: '%s'"
-msgstr "تەپسىلاتى: '% s'"
+msgstr "تەپسىلاتى: '%s'"
 
 msgid "Details not available"
 msgstr "تەپسىلاتى يوق"
@@ -155,10 +155,10 @@ msgid "Enter captcha code:"
 msgstr "Captcha كودىنى كىرگۈزۈڭ"
 
 msgid "Episode %d"
-msgstr "Episode% d"
+msgstr "Episode%d"
 
 msgid "Episode %d: %s"
-msgstr "Episode% d:% s"
+msgstr "Episode%d:%s"
 
 msgid "Episodes"
 msgstr "Episodes"
@@ -185,7 +185,7 @@ msgid "Error loading details"
 msgstr "تەپسىلاتلارنى يۈكلەشتە خاتالىق"
 
 msgid "Error playing episode: %s"
-msgstr "بۆلەك ئويناشتىكى خاتالىق:% s"
+msgstr "بۆلەك ئويناشتىكى خاتالىق:%s"
 
 msgid "Error updating UI"
 msgstr "UI نى يېڭىلاشتا خاتالىق"
@@ -308,7 +308,7 @@ msgid "Pending"
 msgstr "ساقلىنىۋاتىدۇ"
 
 msgid "Playback error: %s"
-msgstr "قويۇش خاتالىقى:% s"
+msgstr "قويۇش خاتالىقى:%s"
 
 msgid "Press GREEN (Movie) or YELLOW (TV Series) to search..."
 msgstr "ئىزدەش ئۈچۈن GREEN (كىنو) ياكى سېرىق (تېلېۋىزىيە يۈرۈشلۈكلىرى) نى بېسىڭ ..."
@@ -362,16 +362,16 @@ msgid "Search timeout"
 msgstr "ئىزدەش ۋاقتى"
 
 msgid "Searching for: '%s'"
-msgstr "ئىزدەش: '% s'"
+msgstr "ئىزدەش: '%s'"
 
 msgid "Searching..."
 msgstr "ئىزدەش ..."
 
 msgid "Season %d"
-msgstr "پەسىل% d"
+msgstr "پەسىل%d"
 
 msgid "Season %d (%d episodes)"
-msgstr "پەسىل% d (% d قىسىم)"
+msgstr "پەسىل%d (%d قىسىم)"
 
 msgid "Seasons"
 msgstr "پەسىللەر"
@@ -422,7 +422,7 @@ msgid "Total: {}  |  Active: {}  |  Completed: {}  |  Errors: {}"
 msgstr "ئومۇمىي: {} | ئاكتىپ: {} | تاماملاندى: {} | خاتالىق: {}"
 
 msgid "Type: %s"
-msgstr "تىپى:% s"
+msgstr "تىپى:%s"
 
 msgid "UP/DOWN groups  |  LEFT/RIGHT cards  |  OK open  |  YELLOW = Downloads"
 msgstr "UP / DOWN گۇرۇپپىلىرى | LEFT / RIGHT كارتا | بولىدۇ ئوچۇق | YELLOW = چۈشۈرۈش"
@@ -452,22 +452,22 @@ msgid "Unknown"
 msgstr "نامەلۇم"
 
 msgid "Updated, %d groups unavailable"
-msgstr "يېڭىلاندى ،% d گۇرۇپپىسىنى ئىشلەتكىلى بولمايدۇ"
+msgstr "يېڭىلاندى ،%d گۇرۇپپىسىنى ئىشلەتكىلى بولمايدۇ"
 
 msgid "Updating"
 msgstr "يېڭىلاش"
 
 msgid "Updating cards %d/%d"
-msgstr "كارتا يېڭىلاش% d /% d"
+msgstr "كارتا يېڭىلاش%d /%d"
 
 msgid "Waiting"
 msgstr "ساقلاش"
 
 msgid "[Altadefinizione] %s"
-msgstr "[يۇقىرى ئېنىقلىما]% s"
+msgstr "[يۇقىرى ئېنىقلىما]%s"
 
 msgid "[CB01] %s"
-msgstr "[CB01]% s"
+msgstr "[CB01]%s"
 
 msgid "error"
 msgstr "خاتالىق"

@@ -60,7 +60,7 @@ msgid "Browse groups and cards with horizontal scrolling"
 msgstr "Sfoglia gruppi e schede con scorrimento orizzontale"
 
 msgid "CANCEL"
-msgstr "CANCELLARE"
+msgstr "ANNULLA"
 
 msgid "CB01 playback error: %s"
 msgstr "Errore di riproduzione CB01: %s"
@@ -123,7 +123,7 @@ msgid "Documentario"
 msgstr "Documentario"
 
 msgid "Download Queue"
-msgstr "Scarica coda"
+msgstr "Coda download"
 
 msgid "Download already completed!"
 msgstr "Download già completato!"
@@ -189,7 +189,7 @@ msgid "Error updating UI"
 msgstr "Errore aggiornamento interfaccia utente"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "Famiglia"
 msgstr "Famiglia"
@@ -243,7 +243,7 @@ msgid "Maximum number of results to display"
 msgstr "Numero massimo di risultati da visualizzare"
 
 msgid "Movie History"
-msgstr "Storia del cinema"
+msgstr "Cronologia film"
 
 msgid "Movie history cleared"
 msgstr "Cronologia film cancellata"

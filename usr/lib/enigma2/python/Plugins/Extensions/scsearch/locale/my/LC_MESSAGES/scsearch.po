@@ -419,7 +419,7 @@ msgid "Top 10 di oggi"
 msgstr "ယနေ့ ထိပ်တန်း 10"
 
 msgid "Total: {}  |  Active: {}  |  Completed: {}  |  Errors: {}"
-msgstr "စုစုပေါင်း- {} | အသက်ဝင်သည်- { } | ပြီးပါပြီ- { } | အမှားများ- {}"
+msgstr "စုစုပေါင်း- {} | အသက်ဝင်သည်- {} | ပြီးပါပြီ- {} | အမှားများ- {}"
 
 msgid "Type: %s"
 msgstr "အမျိုးအစား- %s"

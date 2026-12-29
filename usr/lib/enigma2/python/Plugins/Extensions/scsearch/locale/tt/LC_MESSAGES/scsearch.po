@@ -14,10 +14,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d titles"
-msgstr "% d исемнәр"
+msgstr "%d исемнәр"
 
 msgid "%s %s"
-msgstr "% s% s"
+msgstr "%s%s"
 
 msgid "--- MOVIES ---"
 msgstr "--- Фильмнар ---"
@@ -62,7 +62,7 @@ msgid "CANCEL"
 msgstr "БАСТЫРУ"
 
 msgid "CB01 playback error: %s"
-msgstr "CB01 уйнау хата:% s"
+msgstr "CB01 уйнау хата:%s"
 
 msgid "CONFIRM"
 msgstr "КОНФИРМ"
@@ -116,7 +116,7 @@ msgid "Description not available."
 msgstr "Тасвирлау мөмкин түгел."
 
 msgid "Details for: '%s'"
-msgstr "Детальләр: '% s'"
+msgstr "Детальләр: '%s'"
 
 msgid "Details not available"
 msgstr "Детальләр юк"
@@ -155,10 +155,10 @@ msgid "Enter captcha code:"
 msgstr "Captcha кодын кертегез"
 
 msgid "Episode %d"
-msgstr "Эпизод% d"
+msgstr "Эпизод%d"
 
 msgid "Episode %d: %s"
-msgstr "Эпизод% d:% s"
+msgstr "Эпизод%d:%s"
 
 msgid "Episodes"
 msgstr "Эпизодлар"
@@ -185,7 +185,7 @@ msgid "Error loading details"
 msgstr "Детальләрне йөкләүдә хата"
 
 msgid "Error playing episode: %s"
-msgstr "Эпизод уйнауда хата:% s"
+msgstr "Эпизод уйнауда хата:%s"
 
 msgid "Error updating UI"
 msgstr "UI яңартуда хата"
@@ -308,7 +308,7 @@ msgid "Pending"
 msgstr "Көтелгән"
 
 msgid "Playback error: %s"
-msgstr "Уйнау хата:% s"
+msgstr "Уйнау хата:%s"
 
 msgid "Press GREEN (Movie) or YELLOW (TV Series) to search..."
 msgstr "Эзләү өчен яшел (кино) яки YELLOW (сериал) басыгыз ..."
@@ -362,16 +362,16 @@ msgid "Search timeout"
 msgstr "Эзләү вакыты"
 
 msgid "Searching for: '%s'"
-msgstr "Эзләү: '% s'"
+msgstr "Эзләү: '%s'"
 
 msgid "Searching..."
 msgstr "Эзләү ..."
 
 msgid "Season %d"
-msgstr "Сезон% d"
+msgstr "Сезон%d"
 
 msgid "Season %d (%d episodes)"
-msgstr "Сезон% d (% d эпизодлар)"
+msgstr "Сезон%d (%d эпизодлар)"
 
 msgid "Seasons"
 msgstr "Фасыллар"
@@ -422,7 +422,7 @@ msgid "Total: {}  |  Active: {}  |  Completed: {}  |  Errors: {}"
 msgstr "Барлыгы: {} | Актив: {} | Тәмамланды: {} | Хаталар: {}"
 
 msgid "Type: %s"
-msgstr "Төре:% s"
+msgstr "Төре:%s"
 
 msgid "UP/DOWN groups  |  LEFT/RIGHT cards  |  OK open  |  YELLOW = Downloads"
 msgstr "UP / DOWN төркемнәре | Сул / Уң карточкалар | Ярар ачык | САРЫ = Йөкләүләр"
@@ -452,22 +452,22 @@ msgid "Unknown"
 msgstr "Билгесез"
 
 msgid "Updated, %d groups unavailable"
-msgstr "Яңартылды,% d төркемнәре мөмкин түгел"
+msgstr "Яңартылды,%d төркемнәре мөмкин түгел"
 
 msgid "Updating"
 msgstr "Яңарту"
 
 msgid "Updating cards %d/%d"
-msgstr "Карточкаларны яңарту% d /% d"
+msgstr "Карточкаларны яңарту%d /%d"
 
 msgid "Waiting"
 msgstr "Көтү"
 
 msgid "[Altadefinizione] %s"
-msgstr "[Defгары төшенчә]% s"
+msgstr "[Defгары төшенчә]%s"
 
 msgid "[CB01] %s"
-msgstr "[CB01]% s"
+msgstr "[CB01]%s"
 
 msgid "error"
 msgstr "хата"

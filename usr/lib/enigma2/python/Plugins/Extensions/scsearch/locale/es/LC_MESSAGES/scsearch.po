@@ -188,7 +188,7 @@ msgid "Error updating UI"
 msgstr "Error al actualizar la interfaz de usuario"
 
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
 msgid "Famiglia"
 msgstr "Familia"

@@ -17,7 +17,7 @@ msgid "%d titles"
 msgstr "%d tytułów"
 
 msgid "%s %s"
-msgstr "%SS"
+msgstr ""
 
 msgid "--- MOVIES ---"
 msgstr "--- FILMY ---"
@@ -188,7 +188,7 @@ msgid "Error updating UI"
 msgstr "Błąd aktualizacji interfejsu użytkownika"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "Famiglia"
 msgstr "Rodzina"
