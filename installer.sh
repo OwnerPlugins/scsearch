@@ -1,8 +1,8 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/scsearch/main/installer.sh -O - | /bin/bash
 
-version='1.30'
-changelog=" Improve DownloadManager filename generation by importing re and removing invalid filesystem/ffmpeg characters from titles; preserves SxxExx naming for TV episodes. Minor whitespace/formatting cleanups."
+version='1.31'
+changelog='- Translations repaired: no more crashes in some languages\n- Plugin much smaller: damaged language files removed'
 
 TMPPATH=/tmp/scsearch-install
 FILEPATH=/tmp/scsearch-main.tar.gz

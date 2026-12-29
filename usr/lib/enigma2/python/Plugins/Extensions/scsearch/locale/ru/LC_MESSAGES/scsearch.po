@@ -17,7 +17,7 @@ msgid "%d titles"
 msgstr "%d заголовков"
 
 msgid "%s %s"
-msgstr "%SS"
+msgstr ""
 
 msgid "--- MOVIES ---"
 msgstr "--- ФИЛЬМЫ ---"

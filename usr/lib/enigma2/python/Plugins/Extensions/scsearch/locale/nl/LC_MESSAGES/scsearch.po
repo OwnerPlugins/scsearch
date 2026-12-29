@@ -191,7 +191,7 @@ msgid "Error updating UI"
 msgstr "Fout bij updaten van gebruikersinterface"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Famiglia"
 msgstr "Familie"

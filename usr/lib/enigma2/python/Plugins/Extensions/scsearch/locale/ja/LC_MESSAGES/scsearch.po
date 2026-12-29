@@ -419,7 +419,7 @@ msgid "Total: {}  |  Active: {}  |  Completed: {}  |  Errors: {}"
 msgstr "合計: {} | アクティブ: {} | 完了: {} | エラー: {}"
 
 msgid "Type: %s"
-msgstr "種類"
+msgstr ""
 
 msgid "UP/DOWN groups  |  LEFT/RIGHT cards  |  OK open  |  YELLOW = Downloads"
 msgstr "UP/DOWN グループ | 左/右のカード | OK 開きます | 黄色 = ダウンロード"

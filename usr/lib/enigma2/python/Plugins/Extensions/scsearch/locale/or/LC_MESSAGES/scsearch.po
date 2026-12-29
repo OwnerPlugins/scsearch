@@ -14,10 +14,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d titles"
-msgstr "% d ଆଖ୍ୟାଗୁଡିକ |"
+msgstr "%d ଆଖ୍ୟାଗୁଡିକ |"
 
 msgid "%s %s"
-msgstr "% s% s"
+msgstr "%s%s"
 
 msgid "--- MOVIES ---"
 msgstr "--- ଚଳଚ୍ଚିତ୍ର ---"
@@ -62,7 +62,7 @@ msgid "CANCEL"
 msgstr "ବାତିଲ୍"
 
 msgid "CB01 playback error: %s"
-msgstr "CB01 ପ୍ଲେକ୍ ତ୍ରୁଟି:% s |"
+msgstr "CB01 ପ୍ଲେକ୍ ତ୍ରୁଟି:%s |"
 
 msgid "CONFIRM"
 msgstr "କନଫିରମ୍ |"
@@ -116,7 +116,7 @@ msgid "Description not available."
 msgstr "ବର୍ଣ୍ଣନା ଉପଲବ୍ଧ ନାହିଁ |"
 
 msgid "Details for: '%s'"
-msgstr "ପାଇଁ ବିବରଣୀ: '% s'"
+msgstr "ପାଇଁ ବିବରଣୀ: '%s'"
 
 msgid "Details not available"
 msgstr "ବିବରଣୀ ଉପଲବ୍ଧ ନାହିଁ |"
@@ -155,10 +155,10 @@ msgid "Enter captcha code:"
 msgstr "Captcha କୋଡ୍ ପ୍ରବେଶ କରନ୍ତୁ |"
 
 msgid "Episode %d"
-msgstr "ଏପିସୋଡ୍% d"
+msgstr "ଏପିସୋଡ୍%d"
 
 msgid "Episode %d: %s"
-msgstr "ଏପିସୋଡ୍% d:% s"
+msgstr "ଏପିସୋଡ୍%d:%s"
 
 msgid "Episodes"
 msgstr "ଏପିସୋଡ୍"
@@ -185,7 +185,7 @@ msgid "Error loading details"
 msgstr "ବିବରଣୀ ଧାରଣ କରିବାରେ ତ୍ରୁଟି |"
 
 msgid "Error playing episode: %s"
-msgstr "ଏପିସୋଡ୍ ଖେଳିବାରେ ତ୍ରୁଟି:% s"
+msgstr "ଏପିସୋଡ୍ ଖେଳିବାରେ ତ୍ରୁଟି:%s"
 
 msgid "Error updating UI"
 msgstr "UI ଅଦ୍ୟତନ କରିବାରେ ତ୍ରୁଟି |"
@@ -308,7 +308,7 @@ msgid "Pending"
 msgstr "ବିଚାରାଧୀନ ଅଛି"
 
 msgid "Playback error: %s"
-msgstr "ପ୍ଲେକ୍ ତ୍ରୁଟି:% s"
+msgstr "ପ୍ଲେକ୍ ତ୍ରୁଟି:%s"
 
 msgid "Press GREEN (Movie) or YELLOW (TV Series) to search..."
 msgstr "ସନ୍ଧାନ କରିବାକୁ ଗ୍ରୀନ୍ (ଚଳଚ୍ଚିତ୍ର) କିମ୍ବା YELLOW (ଟିଭି ସିରିଜ୍) ଦବାନ୍ତୁ ..."
@@ -362,16 +362,16 @@ msgid "Search timeout"
 msgstr "ସମୟ ସମାପ୍ତ କରନ୍ତୁ |"
 
 msgid "Searching for: '%s'"
-msgstr "ଖୋଜୁଛି: '% s'"
+msgstr "ଖୋଜୁଛି: '%s'"
 
 msgid "Searching..."
 msgstr "ଖୋଜୁଛି ..."
 
 msgid "Season %d"
-msgstr "Ason ତୁ% d"
+msgstr "Ason ତୁ%d"
 
 msgid "Season %d (%d episodes)"
-msgstr "Ason ତୁ% d (% d ଏପିସୋଡ୍)"
+msgstr "Ason ତୁ%d (%d ଏପିସୋଡ୍)"
 
 msgid "Seasons"
 msgstr "Asons ତୁଗୁଡିକ |"
@@ -422,7 +422,7 @@ msgid "Total: {}  |  Active: {}  |  Completed: {}  |  Errors: {}"
 msgstr "ସମୁଦାୟ: {} | ସକ୍ରିୟ: {} | | ସମାପ୍ତ: {} | | ତ୍ରୁଟି: {}"
 
 msgid "Type: %s"
-msgstr "ପ୍ରକାର:% s"
+msgstr "ପ୍ରକାର:%s"
 
 msgid "UP/DOWN groups  |  LEFT/RIGHT cards  |  OK open  |  YELLOW = Downloads"
 msgstr "UP / DOWN ଗୋଷ୍ଠୀ | | LEFT / RIGHT କାର୍ଡ | ଠିକ ଅଛି ଖୋଲ | YELLOW = ଡାଉନଲୋଡ୍ |"
@@ -452,22 +452,22 @@ msgid "Unknown"
 msgstr "ଅଜ୍ଞାତ"
 
 msgid "Updated, %d groups unavailable"
-msgstr "ଅଦ୍ୟତନ,% d ଗୋଷ୍ଠୀ ଉପଲବ୍ଧ ନାହିଁ |"
+msgstr "ଅଦ୍ୟତନ,%d ଗୋଷ୍ଠୀ ଉପଲବ୍ଧ ନାହିଁ |"
 
 msgid "Updating"
 msgstr "ଅଦ୍ୟତନ"
 
 msgid "Updating cards %d/%d"
-msgstr "କାର୍ଡ ଅଦ୍ୟତନ କରିବା% d /% d"
+msgstr "କାର୍ଡ ଅଦ୍ୟତନ କରିବା%d /%d"
 
 msgid "Waiting"
 msgstr "ଅପେକ୍ଷା"
 
 msgid "[Altadefinizione] %s"
-msgstr "[ଉଚ୍ଚ ସଂଜ୍ଞା]% s"
+msgstr "[ଉଚ୍ଚ ସଂଜ୍ଞା]%s"
 
 msgid "[CB01] %s"
-msgstr "[CB01]% s |"
+msgstr "[CB01]%s |"
 
 msgid "error"
 msgstr "ତ୍ରୁଟି"

@@ -14,10 +14,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d titles"
-msgstr "% d atlar"
+msgstr "%d atlar"
 
 msgid "%s %s"
-msgstr "% s% s"
+msgstr "%s%s"
 
 msgid "--- MOVIES ---"
 msgstr "--- Kinolar ---"
@@ -62,7 +62,7 @@ msgid "CANCEL"
 msgstr "ANCATY .."
 
 msgid "CB01 playback error: %s"
-msgstr "CB01 oýnamak ýalňyşlygy:% s"
+msgstr "CB01 oýnamak ýalňyşlygy:%s"
 
 msgid "CONFIRM"
 msgstr "KONFIRM"
@@ -116,7 +116,7 @@ msgid "Description not available."
 msgstr "Düşündiriş ýok"
 
 msgid "Details for: '%s'"
-msgstr "Jikme-jiklikler: '% s'"
+msgstr "Jikme-jiklikler: '%s'"
 
 msgid "Details not available"
 msgstr "Jikme-jiklikler ýok"
@@ -155,10 +155,10 @@ msgid "Enter captcha code:"
 msgstr "Captcha koduny giriziň"
 
 msgid "Episode %d"
-msgstr "Bölüm% d"
+msgstr "Bölüm%d"
 
 msgid "Episode %d: %s"
-msgstr "Bölüm% d:% s"
+msgstr "Bölüm%d:%s"
 
 msgid "Episodes"
 msgstr "Bölümler"
@@ -185,7 +185,7 @@ msgid "Error loading details"
 msgstr "Jikme-jiklikleri ýüklemekde säwlik"
 
 msgid "Error playing episode: %s"
-msgstr "Bölüm oýnamakda säwlik:% s"
+msgstr "Bölüm oýnamakda säwlik:%s"
 
 msgid "Error updating UI"
 msgstr "UI täzelenmekde säwlik"
@@ -308,7 +308,7 @@ msgid "Pending"
 msgstr "Garaşylýar"
 
 msgid "Playback error: %s"
-msgstr "Aýtdyrmak säwligi:% s"
+msgstr "Aýtdyrmak säwligi:%s"
 
 msgid "Press GREEN (Movie) or YELLOW (TV Series) to search..."
 msgstr "Gözlemek üçin REaşyl (Kino) ýa-da YELLOW (Teleserial) basyň ..."
@@ -362,16 +362,16 @@ msgid "Search timeout"
 msgstr "Gözleg wagty gutar"
 
 msgid "Searching for: '%s'"
-msgstr "Gözleýär: '% s'"
+msgstr "Gözleýär: '%s'"
 
 msgid "Searching..."
 msgstr "Gözleg ..."
 
 msgid "Season %d"
-msgstr "Möwsüm% d"
+msgstr "Möwsüm%d"
 
 msgid "Season %d (%d episodes)"
-msgstr "Möwsüm% d (% d bölümler)"
+msgstr "Möwsüm%d (%d bölümler)"
 
 msgid "Seasons"
 msgstr "Möwsümler"
@@ -422,7 +422,7 @@ msgid "Total: {}  |  Active: {}  |  Completed: {}  |  Errors: {}"
 msgstr "Jemi: {} | Işjeň: {} | Tamamlandy: {} | Rorsalňyşlyklar: {}"
 
 msgid "Type: %s"
-msgstr "Görnüşi:% s"
+msgstr "Görnüşi:%s"
 
 msgid "UP/DOWN groups  |  LEFT/RIGHT cards  |  OK open  |  YELLOW = Downloads"
 msgstr "UP / DOWN toparlary | Çep / HUKUK kartlary | Bolýar açyk | SELLOW = süklemeler"
@@ -452,22 +452,22 @@ msgid "Unknown"
 msgstr "Näbelli"
 
 msgid "Updated, %d groups unavailable"
-msgstr "Täzelendi,% d toparlary elýeterli däl"
+msgstr "Täzelendi,%d toparlary elýeterli däl"
 
 msgid "Updating"
 msgstr "Täzelenme"
 
 msgid "Updating cards %d/%d"
-msgstr "Kartalary täzelemek% d /% d"
+msgstr "Kartalary täzelemek%d /%d"
 
 msgid "Waiting"
 msgstr "Garaşmak"
 
 msgid "[Altadefinizione] %s"
-msgstr "[Defokary kesgitleme]% s"
+msgstr "[Defokary kesgitleme]%s"
 
 msgid "[CB01] %s"
-msgstr "[CB01]% s"
+msgstr "[CB01]%s"
 
 msgid "error"
 msgstr "ýalňyşlyk"

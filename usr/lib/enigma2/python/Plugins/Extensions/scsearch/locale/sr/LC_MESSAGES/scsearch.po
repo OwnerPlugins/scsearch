@@ -14,10 +14,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d titles"
-msgstr "%д наслова"
+msgstr "%d наслова"
 
 msgid "%s %s"
-msgstr "%с %с"
+msgstr "%s %s"
 
 msgid "--- MOVIES ---"
 msgstr "--- ФИЛМОВИ ---"
@@ -62,7 +62,7 @@ msgid "CANCEL"
 msgstr "ЦАНЦЕЛ"
 
 msgid "CB01 playback error: %s"
-msgstr "ЦБ01 грешка при репродукцији: %с"
+msgstr "ЦБ01 грешка при репродукцији: %s"
 
 msgid "CONFIRM"
 msgstr "ПОТВРДИ"
@@ -89,7 +89,7 @@ msgid "Code:"
 msgstr "код:"
 
 msgid "Code: {self.captcha_code}"
-msgstr "Код: {селф.цаптцха_цоде}"
+msgstr "Код: {self.captcha_code}"
 
 msgid "Commedia"
 msgstr "Цоммедиа"
@@ -116,7 +116,7 @@ msgid "Description not available."
 msgstr "Опис није доступан."
 
 msgid "Details for: '%s'"
-msgstr "Детаљи за: '%с'"
+msgstr "Детаљи за: '%s'"
 
 msgid "Details not available"
 msgstr "Детаљи нису доступни"
@@ -155,10 +155,10 @@ msgid "Enter captcha code:"
 msgstr "Унесите Цаптцха код"
 
 msgid "Episode %d"
-msgstr "Епизода %д"
+msgstr "Епизода %d"
 
 msgid "Episode %d: %s"
-msgstr "Епизода %д: %с"
+msgstr "Епизода %d: %s"
 
 msgid "Episodes"
 msgstr "Епизоде"
@@ -185,7 +185,7 @@ msgid "Error loading details"
 msgstr "Грешка при учитавању детаља"
 
 msgid "Error playing episode: %s"
-msgstr "Грешка при репродукцији епизоде: %с"
+msgstr "Грешка при репродукцији епизоде: %s"
 
 msgid "Error updating UI"
 msgstr "Грешка при ажурирању корисничког интерфејса"
@@ -203,7 +203,7 @@ msgid "Fantasy"
 msgstr "Фантазија"
 
 msgid "Free: {:.2f} GB / {:.2f} GB"
-msgstr "Бесплатно: __ЦСХ_0__ ГБ / __ЦСХ_0__ ГБ"
+msgstr "Бесплатно: {:.2f} ГБ / {:.2f} ГБ"
 
 msgid "GROUPS"
 msgstr "ГРУПЕ"
@@ -308,7 +308,7 @@ msgid "Pending"
 msgstr "На чекању"
 
 msgid "Playback error: %s"
-msgstr "Грешка при репродукцији: %с"
+msgstr "Грешка при репродукцији: %s"
 
 msgid "Press GREEN (Movie) or YELLOW (TV Series) to search..."
 msgstr "Притисните ЗЕЛЕНО (филм) или ЖУТО (ТВ серија) да претражите..."
@@ -362,16 +362,16 @@ msgid "Search timeout"
 msgstr "Временско ограничење претраге"
 
 msgid "Searching for: '%s'"
-msgstr "Тражи се: '%с'"
+msgstr "Тражи се: '%s'"
 
 msgid "Searching..."
 msgstr "Тражи се..."
 
 msgid "Season %d"
-msgstr "Сезона %д"
+msgstr "Сезона %d"
 
 msgid "Season %d (%d episodes)"
-msgstr "%д сезона (%д епизода)"
+msgstr "%d сезона (%d епизода)"
 
 msgid "Seasons"
 msgstr "Годишња доба"
@@ -422,7 +422,7 @@ msgid "Total: {}  |  Active: {}  |  Completed: {}  |  Errors: {}"
 msgstr "Укупно: {} | Активан: {} | Завршено: {} | Грешке: {}"
 
 msgid "Type: %s"
-msgstr "Тип: %с"
+msgstr "Тип: %s"
 
 msgid "UP/DOWN groups  |  LEFT/RIGHT cards  |  OK open  |  YELLOW = Downloads"
 msgstr "ГОРЕ/ДОЛЕ групе | ЛЕВО/ДЕСНО карте | ОК отвори | ЖУТА = Преузимања"
@@ -452,22 +452,22 @@ msgid "Unknown"
 msgstr "Непознато"
 
 msgid "Updated, %d groups unavailable"
-msgstr "Ажурирано, %д група није доступно"
+msgstr "Ажурирано, %d група није доступно"
 
 msgid "Updating"
 msgstr "Ажурирање"
 
 msgid "Updating cards %d/%d"
-msgstr "Ажурирање картица %д/%д"
+msgstr "Ажурирање картица %d/%d"
 
 msgid "Waiting"
 msgstr "Чекам"
 
 msgid "[Altadefinizione] %s"
-msgstr "[Хигх Дефинитион] %с"
+msgstr "[Хигх Дефинитион] %s"
 
 msgid "[CB01] %s"
-msgstr "[ЦБ01] %с"
+msgstr "[ЦБ01] %s"
 
 msgid "error"
 msgstr "грешка"
