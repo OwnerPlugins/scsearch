@@ -159,13 +159,11 @@ if [ "$OSTYPE" = "OE" ]; then
         enigma2-plugin-extensions-streamlinkwrapper \
         enigma2-plugin-extensions-streamlinkproxyv \
         enigma2-plugin-extensions-ytdlpwrapper \
-        enigma2-plugin-extensions-ytdlwrapper \
         python3-re \
         gstreamer1.0-plugins-bad \
         gstreamer1.0-plugins-ugly \
         gstreamer1.0-libav \
-        ${PY}-yt-dlp \
-        ${PY}-youtube-dl; do
+        ${PY}-yt-dlp; do
         install_pkg "$pkg"
     done
 fi
