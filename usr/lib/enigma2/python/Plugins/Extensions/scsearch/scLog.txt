@@ -1,0 +1,5 @@
+2026-08-24 13:27:33 - INFO - ================================================================================
+2026-08-24 13:27:33 - INFO - SC SEARCH PLUGIN STARTED
+2026-08-24 13:27:33 - INFO - Log file: C:\Users\danil\PycharmProjects\SC_SearchGIT\scsearch\usr\lib\enigma2\python\Plugins\Extensions\scsearch\scLog.txt
+2026-08-24 13:27:33 - INFO - ================================================================================
+2026-08-24 13:27:33 - WARNING - SEARCH: Altadefinizione class missing; clearing stale bytecode and reloading
